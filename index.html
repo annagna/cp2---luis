@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Web de Conscientização sobre Inteligência Artificial Responsável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <input type="checkbox" id="modo-escuro-toggle" class="dark-mode-input">
+
+    <div class="wrapper">
+
+        <header class="main-header">
+            <div class="container header-flex">
+                <div class="logo">IA <span>Responsável</span></div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="#introducao">Início</a></li>
+                        <li><a href="#comparativo">Tabela</a></li>
+                        <li><a href="#passos">Diretrizes</a></li>
+                        <li><a href="#cadastro-form">Contato</a></li>
+                    </ul>
+                </nav>
+                <label for="modo-escuro-toggle" class="dark-mode-label" title="Alternar Modo Escuro">
+                    <span class="lua">🌙</span>
+                    <span class="sol">☀️</span>
+                </label>
+            </div>
+        </header>
+
+        <section class="hero-banner">
+            <div class="container hero-conteudo">
+                <h1>Uso Responsável da Inteligência Artificial</h1>
+                <p class="subtitulo-hero">Inovação com ética e consciência</p>
+            </div>
+        </section>
+
+        <main class="container secao-principal">
+            
+            <section id="introducao" class="introducao">
+                <h2>O que é a Inteligência Artificial?</h2>
+                <p>A Inteligência Artificial (IA) é uma área da ciência da computação voltada para a criação de sistemas capazes de simular o raciocínio humano. Ela atua por meio de algoritmos e processamento de dados para resolver problemas complexos.</p>
+                
+                <figure class="imagem-ilustrativa">
+                    <img src="https://icmc.usp.br/imprensa/6422/destaque-especialistas-mundiais-criam-documento-sobre-capacidades-e-riscos-da-inteligencia-artificial.jpg" alt="Representação em nós de redes neurais artificiais">
+                    <figcaption>Conexões abstratas simulando uma rede neural artificial responsável.</figcaption>
+                </figure>
+            </section>
+
+            <section id="comparativo" class="secao-tabela">
+                <h2>Tabela Comparativa de Impactos</h2>
+                <div class="tabela-responsiva">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Usos Positivos (+)</th>
+                                <th>Usos Negativos (-)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Automação de tarefas repetitivas e cansativas.</td>
+                                <td>Risco de desemprego estrutural em setores operacionais.</td>
+                            </tr>
+                            <tr>
+                                <td>Diagnósticos médicos mais rápidos e precisos.</td>
+                                <td>Propagação de preconceitos e vieses algorítmicos.</td>
+                            </tr>
+                            <tr>
+                                <td>Análise em tempo real de grandes volumes de dados.</td>
+                                <td>Criação em massa de desinformação (Deepfakes).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="passos" class="secao-passos">
+                <h2>Passos para uma IA Responsável</h2>
+                <ol class="lista-passos">
+                    <li><strong>Transparência:</strong> Os critérios de decisão dos algoritmos devem ser claros e explicáveis.</li>
+                    <li><strong>Justiça e Mitigação de Vieses:</strong> Dados de treino devem ser diversos para evitar preconceitos.</li>
+                    <li><strong>Privacidade e Segurança:</strong> Dados dos usuários precisam ser protegidos rigidensamente.</li>
+                    <li><strong>Responsabilidade Humana:</strong> Deve haver sempre supervisão humana nas decisões finais automatizadas.</li>
+                </ol>
+            </section>
+
+            <section class="registration-box">
+                <h2>Sugestões e Contato</h2>
+                <form id="cadastro-form">
+                    <div class="form-grupo">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="seuemail@provedor.com" required>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="opiniao">Sugestão/Opinião:</label>
+                        <input type="text" id="opiniao" name="opiniao" placeholder="Deixe sua opinião sobre a IA" required>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Enviar Opinião</button>
+                </form>
+            </section>
+        </main>
+
+        <footer class="footer-simples">
+            <p>&copy; 2026 - Conteúdo sobre Conscientização de IA Responsável</p>
+        </footer>
+
+    </div> </body>
+</html>
